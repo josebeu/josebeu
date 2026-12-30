@@ -1,0 +1,330 @@
+{
+  "$schema": "https://readme.niessen.dev/schema.json",
+  "version": 1,
+  "kind": "profile",
+  "profile": {
+    "login": "josebeu",
+    "location": {
+      "city": "Porto",
+      "latitude": 41.148,
+      "longitude": -8.611,
+      "timezone": "Europe/Lisbon"
+    },
+    "links": [
+      {
+        "icon": "github",
+        "label": "GitHub",
+        "url": "https://github.com/octocat",
+        "handle": "@octocat"
+      },
+      {
+        "icon": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/",
+        "handle": "in/octocat"
+      },
+      {
+        "icon": "website",
+        "label": "Website",
+        "url": "https://github.blog",
+        "handle": "github.blog"
+      }
+    ]
+  },
+  "project": {
+    "repo": "octocat/aurora",
+    "packages": {
+      "npm": "",
+      "pypi": "",
+      "crates": ""
+    }
+  },
+  "theme": {
+    "preset": "forest",
+    "overrides": {},
+    "font": "inter",
+    "headingFont": "geist-sans",
+    "radius": 12,
+    "border": 1,
+    "texture": "dots",
+    "motion": "full",
+    "surface": true
+  },
+  "layout": [
+    {
+      "id": "r8zcg6bveb",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "options": {
+            "title": "",
+            "roles": [],
+            "typewriter": true,
+            "greeting": true,
+            "emblem": "heart",
+            "emblemStyle": "plain",
+            "glitch": false,
+            "scanline": false,
+            "glow": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zcg67kec",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "socials",
+          "type": "socials",
+          "options": {
+            "style": "pill",
+            "iconColor": "brand",
+            "runner": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zcg2paed",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "divider",
+          "type": "divider",
+          "options": {
+            "style": "pulse",
+            "ornament": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zcg2nlef",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stats",
+          "type": "stats",
+          "options": {
+            "label": "stats · live from github",
+            "tiles": [
+              "longest",
+              "best",
+              "prs",
+              "lastYear",
+              "repos",
+              "commits",
+              "reviews",
+              "active"
+            ],
+            "ring": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zcg53qeg",
+      "align": "right",
+      "blocks": [
+        {
+          "id": "contrib",
+          "type": "contrib",
+          "options": {
+            "label": "contributions · last 12 months",
+            "shape": "square",
+            "weekly": true,
+            "callout": true,
+            "beam": false,
+            "legend": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zcg4msej",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "divider-2",
+          "type": "divider",
+          "options": {
+            "style": "pulse",
+            "ornament": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zch2jbel",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "stack",
+          "type": "stack",
+          "options": {
+            "label": "tech stack · orbit",
+            "emblem": "coffee",
+            "legend": true,
+            "rings": [
+              {
+                "label": "Languages",
+                "icons": [
+                  "typescript",
+                  "python",
+                  "go"
+                ]
+              },
+              {
+                "label": "Frameworks",
+                "icons": [
+                  "react",
+                  "nextjs",
+                  "nodejs",
+                  "tailwindcss"
+                ]
+              },
+              {
+                "label": "Infra & data",
+                "icons": [
+                  "docker",
+                  "kubernetes",
+                  "aws",
+                  "postgresql",
+                  "githubactions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zch9uer",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "trophies",
+          "type": "trophies",
+          "options": {
+            "label": "achievements",
+            "trophies": [
+              "streak",
+              "month",
+              "polyglot",
+              "veteran",
+              "shipper",
+              "stars",
+              "chronotype",
+              "consistent"
+            ],
+            "columns": "4"
+          }
+        },
+        {
+          "id": "today",
+          "type": "today",
+          "options": {
+            "label": "today",
+            "weather": true,
+            "moon": true,
+            "quote": true,
+            "quotes": [
+              {
+                "text": "Simplicity is prerequisite for reliability.",
+                "author": "Edsger W. Dijkstra"
+              },
+              {
+                "text": "Make it work, make it right, make it fast.",
+                "author": "Kent Beck"
+              },
+              {
+                "text": "Talk is cheap. Show me the code.",
+                "author": "Linus Torvalds"
+              },
+              {
+                "text": "First, solve the problem. Then, write the code.",
+                "author": "John Johnson"
+              },
+              {
+                "text": "Premature optimization is the root of all evil.",
+                "author": "Donald Knuth"
+              },
+              {
+                "text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+                "author": "Martin Fowler"
+              },
+              {
+                "text": "Programs must be written for people to read, and only incidentally for machines to execute.",
+                "author": "Harold Abelson"
+              },
+              {
+                "text": "The best error message is the one that never shows up.",
+                "author": "Thomas Fuchs"
+              },
+              {
+                "text": "Deleted code is debugged code.",
+                "author": "Jeff Sickel"
+              },
+              {
+                "text": "Code never lies, comments sometimes do.",
+                "author": "Ron Jeffries"
+              },
+              {
+                "text": "Simple things should be simple, complex things should be possible.",
+                "author": "Alan Kay"
+              },
+              {
+                "text": "The most disastrous thing that you can ever learn is your first programming language.",
+                "author": "Alan Kay"
+              }
+            ],
+            "unit": "c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zch5j6es",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "divider-3",
+          "type": "divider",
+          "options": {
+            "style": "comet",
+            "ornament": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "r8zch4fget",
+      "align": "center",
+      "blocks": [
+        {
+          "id": "footer",
+          "type": "footer",
+          "options": {
+            "message": "rebuilt every night by readme studio",
+            "stamp": true,
+            "barcode": true,
+            "waves": true,
+            "credit": false
+          }
+        }
+      ]
+    }
+  ],
+  "output": {
+    "branch": "readme-studio",
+    "modes": [
+      "dark",
+      "light"
+    ],
+    "repository": "",
+    "schedule": "17 2 * * *"
+  }
+}
